@@ -1,0 +1,187 @@
+﻿<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,300;0,400;0,700;1,300&amp;family=Manrope:wght@200;300;400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-fixed-dim": "#474747",
+              "on-tertiary-fixed-variant": "#e2e2e2",
+              "secondary-fixed": "#c8c6c5",
+              "on-secondary-fixed-variant": "#3c3b3b",
+              "secondary-fixed-dim": "#adabaa",
+              "on-error-container": "#ffdad6",
+              "on-primary": "#1a1c1c",
+              "outline-variant": "#474747",
+              "surface-container": "#1f1f1f",
+              "on-tertiary": "#1b1b1b",
+              "surface-container-lowest": "#0e0e0e",
+              "tertiary-fixed": "#5e5e5e",
+              "on-tertiary-container": "#000000",
+              "surface-variant": "#353535",
+              "on-secondary-fixed": "#1c1b1b",
+              "inverse-surface": "#e2e2e2",
+              "surface-bright": "#393939",
+              "on-error": "#690005",
+              "surface": "#131313",
+              "on-primary-container": "#000000",
+              "on-tertiary-fixed": "#ffffff",
+              "primary-container": "#d4d4d4",
+              "secondary": "#c8c6c5",
+              "secondary-container": "#474746",
+              "inverse-primary": "#5d5f5f",
+              "tertiary": "#e2e2e2",
+              "on-primary-fixed-variant": "#e2e2e2",
+              "surface-container-highest": "#353535",
+              "primary-fixed": "#5d5f5f",
+              "outline": "#919191",
+              "on-surface-variant": "#c6c6c6",
+              "surface-container-high": "#2a2a2a",
+              "surface-container-low": "#1b1b1b",
+              "inverse-on-surface": "#303030",
+              "primary": "#ffffff",
+              "surface-dim": "#131313",
+              "on-background": "#e2e2e2",
+              "on-primary-fixed": "#ffffff",
+              "surface-tint": "#c6c6c7",
+              "error": "#ffb4ab",
+              "background": "#131313",
+              "on-secondary": "#1c1b1b",
+              "on-surface": "#e2e2e2",
+              "primary-fixed-dim": "#454747",
+              "tertiary-container": "#919191",
+              "error-container": "#93000a",
+              "on-secondary-container": "#e5e2e1"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #131313;
+            color: #e2e2e2;
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(19, 19, 19, 0) 60%, rgba(19, 19, 19, 1) 100%);
+        }
+    </style>
+</head>
+<body class="antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-neutral-900/70 backdrop-blur-xl">
+<div class="flex justify-between items-center w-full px-12 py-8 mx-auto max-w-[1920px]">
+<div class="text-3xl font-['Noto_Serif'] italic font-light tracking-widest text-white uppercase">Gpon</div>
+<div class="hidden md:flex items-center gap-12">
+<a class="font-['Noto_Serif'] tracking-[0.05em] uppercase text-xs text-white border-b border-white/40 pb-1 scale-100 active:scale-95 transition-all duration-500 ease-in-out" href="index.html">Về Chúng Tôi</a>
+<a class="font-['Noto_Serif'] tracking-[0.05em] uppercase text-xs text-white/60 hover:text-white transition-all duration-500 ease-in-out" href="san-pham.html">Sản Phẩm</a>
+<a class="font-['Noto_Serif'] tracking-[0.05em] uppercase text-xs text-white/60 hover:text-white transition-all duration-500 ease-in-out" href="online-showroom.html">Online Showroom</a>
+<a class="font-['Noto_Serif'] tracking-[0.05em] uppercase text-xs text-white/60 hover:text-white transition-all duration-500 ease-in-out" href="cong-nghe.html">Công Nghệ</a>
+<a class="font-['Noto_Serif'] tracking-[0.05em] uppercase text-xs text-white/60 hover:text-white transition-all duration-500 ease-in-out" href="lien-he.html">Liên Hệ</a>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-white cursor-pointer hover:opacity-70 transition-opacity" data-icon="person">person</span>
+<span class="material-symbols-outlined text-white cursor-pointer hover:opacity-70 transition-opacity" data-icon="shopping_bag">shopping_bag</span>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="min-h-screen">
+<!-- Hero Section -->
+<section class="relative h-screen w-full overflow-hidden">
+<img alt="Gpon Luxury Showroom" class="absolute inset-0 w-full h-full object-cover grayscale brightness-50" data-alt="dramatic interior of a minimalist luxury car showroom with polished black floors, high ceilings, and soft cinematic overhead lighting on a single white car" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJZ52N2JAfnm9EVj__23XHHTbteb-ST2pMyDey4SHxQ4OBbGAo70XpeYwRZfpOd6rCSvqPOnoih5Hi23LOOGg-EUBN9qfOh9V0dkR0yF9Oqsbf1rwOPRlNFDthWt_hfynbWXMaZXQuIjimPvWtt-derG4JK1EpPKy9fELCA36k7dvLh-ThyIM2OE0XYdoiiFWeQkYJjI3oQYQ8g8xPb5oV6_XpFuoLmWrbJwxjABlmWSjkpPycxoqqhzX6ZUF85BkxTH0JvjgS0Ms"/>
+<div class="absolute inset-0 hero-gradient"></div>
+<div class="relative z-10 h-full flex flex-col justify-end px-12 pb-24 max-w-[1920px] mx-auto">
+<p class="font-body text-sm tracking-[0.3em] uppercase text-white/60 mb-6">Di Sản &amp; Tầm Nhìn</p>
+<h1 class="font-headline italic text-6xl md:text-8xl font-light text-white leading-tight max-w-4xl">Sự Quyền Uy <br/>Trong Tĩnh Lặng.</h1>
+</div>
+</section>
+<!-- Brand Story Section -->
+<section class="py-32 px-12 max-w-[1920px] mx-auto grid grid-cols-1 md:grid-cols-12 gap-16">
+<div class="md:col-span-5 flex flex-col justify-center">
+<h2 class="font-headline text-4xl mb-12 text-white">Câu Chuyện Thương Hiệu</h2>
+<div class="space-y-8 font-body text-on-surface-variant leading-relaxed text-lg font-light tracking-wide">
+<p>Khởi đầu từ niềm đam mê với sự hoàn mỹ tuyệt đối trong kỹ thuật cơ khí, Gpon không chỉ là một thương hiệu ô tô; đó là một biểu tượng của lối sống tinh hoa.</p>
+<p>Chúng tôi tin rằng sự sang trọng thực sự không nằm ở những tiếng ồn ào phô trương, mà nằm ở sự tĩnh lặng đầy quyền uy của những cỗ máy được chế tác thủ công tỉ mỉ.</p>
+</div>
+</div>
+<div class="md:col-span-7">
+<div class="aspect-[16/9] bg-surface-container-low overflow-hidden">
+<img alt="Mechanical Detail" class="w-full h-full object-cover grayscale opacity-80" data-alt="extreme close-up of a luxury car's metallic engine components and intricate gear mechanisms with high contrast monochrome lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbW43RuMDkwJhaQj4EfGZd6EVRG8KDEVKCP4FeNFwn3Tbbbin4XnsKuZ79lFoyU6Ll5LgeIK4yWYQuuefzsNrlpuHUazEL9me8U_FZoC0XkypP23cTcMBjWVSfcC34FYl5BKjQqyGsEjM2KqNE1ARuyK3hTUSzBstrUxSe4fP2GO8Eb6hy_VfZbvDJGA1iwAK_6TODGqQ65wlOrpNfpHjrS4qE6IujYbiCfGpK34KQyzml9iU6xUyNV-VYTMHz7EzL3zU8B-sTOCg"/>
+</div>
+</div>
+</section>
+<!-- Values Bento Grid -->
+<section class="py-32 px-12 bg-surface-container-lowest">
+<div class="max-w-[1920px] mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-1">
+<!-- Value 1 -->
+<div class="bg-surface p-16 flex flex-col aspect-square justify-between border-r border-b border-white/5">
+<span class="text-4xl font-headline italic text-white/20">01</span>
+<div>
+<h3 class="font-headline text-2xl text-white mb-4 italic">Kỹ Nghệ Thủ Công</h3>
+<p class="font-body text-sm text-on-surface-variant tracking-wider leading-loose">Mỗi chi tiết nội thất được khâu tay bởi các nghệ nhân với hơn 20 năm kinh nghiệm, sử dụng chất liệu da thuộc cao cấp nhất từ vùng Alps.</p>
+</div>
+</div>
+<!-- Value 2 -->
+<div class="bg-surface p-16 flex flex-col aspect-square justify-between border-b border-white/5">
+<span class="text-4xl font-headline italic text-white/20">02</span>
+<div>
+<h3 class="font-headline text-2xl text-white mb-4 italic">Hiệu Suất Vượt Trội</h3>
+<p class="font-body text-sm text-on-surface-variant tracking-wider leading-loose">Động cơ được thiết kế để mang lại sức mạnh tức thời trong sự êm ái tuyệt đối. Một trải nghiệm lái không tiếng ồn, chỉ có sự rung cảm của quyền lực.</p>
+</div>
+</div>
+<!-- Value 3 -->
+<div class="bg-surface p-16 flex flex-col aspect-square justify-between border-l border-b border-white/5">
+<span class="text-4xl font-headline italic text-white/20">03</span>
+<div>
+<h3 class="font-headline text-2xl text-white mb-4 italic">Triết Lý Thiết Kế</h3>
+<p class="font-body text-sm text-on-surface-variant tracking-wider leading-loose">Loại bỏ những chi tiết thừa thãi để tôn vinh những đường cong khí động học thuần khiết. Gpon là sự giao thoa giữa nghệ thuật vị lai và di sản cổ điển.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Quote Section -->
+<section class="py-48 px-12 text-center max-w-4xl mx-auto">
+<span class="material-symbols-outlined text-white/40 text-5xl mb-8" data-icon="format_quote">format_quote</span>
+<p class="font-headline italic text-3xl md:text-5xl text-white leading-tight font-light">"Chúng tôi không chế tạo xe hơi để di chuyển. Chúng tôi chế tạo xe hơi để thay đổi cách bạn cảm nhận về sự tự do."</p>
+<div class="mt-12 h-[1px] w-24 bg-white/20 mx-auto"></div>
+<p class="mt-8 font-body text-xs tracking-[0.4em] uppercase text-on-surface-variant">Nhà Sáng Lập Gpon</p>
+</section>
+<!-- Full Width Visual -->
+<section class="h-[716px] w-full overflow-hidden">
+<img alt="Luxury Drive" class="w-full h-full object-cover grayscale contrast-125" data-alt="wide shot of a dark luxury sports car driving on a lonely coastal road at dawn with deep shadows and misty atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_1M50kGTV2GxKMfo_kEbA2GbxeVKpJbQJX9E9YDZujw6gwBawRjfbTBFIX_449vSASHg1Old2cU5v5iPJqTTWxEXYyn96rzGiSv63slGl1SERtL6Rlj_xql6HmccygN1dr3Egj-ogPHAXXfr7S3MqDc5aKrJ2JpZE8hxg86f-ydUwRj3mc7SqCGPIaQz3YV4q6gstqyS2qalXcOmrzyEyXuSO1VSailkBEbP9u5c7zvA7LmOWC24P1_OOHk9LkKhVxMs0rHjwupg"/>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-neutral-900 w-full border-t border-white/5">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-12 py-16 gap-8 mx-auto max-w-[1920px]">
+<div class="text-xl font-['Noto_Serif'] italic tracking-tighter text-white">Gpon</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-['Manrope'] font-light tracking-[0.1em] text-[10px] uppercase text-white/40 hover:text-white transition-colors duration-300" href="#">Chính sách bảo mật</a>
+<a class="font-['Manrope'] font-light tracking-[0.1em] text-[10px] uppercase text-white/40 hover:text-white transition-colors duration-300" href="#">Điều khoản sử dụng</a>
+<a class="font-['Manrope'] font-light tracking-[0.1em] text-[10px] uppercase text-white/40 hover:text-white transition-colors duration-300" href="#">Hệ thống đại lý</a>
+<a class="font-['Manrope'] font-light tracking-[0.1em] text-[10px] uppercase text-white/40 hover:text-white transition-colors duration-300" href="#">Tuyển dụng</a>
+</div>
+<p class="font-['Manrope'] font-light tracking-[0.1em] text-[10px] uppercase text-white/40">© 2024 Gpon. Sự Quyền Uy Tĩnh Lặng.</p>
+</div>
+</footer>
+</body></html>

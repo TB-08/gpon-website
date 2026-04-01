@@ -1,0 +1,277 @@
+﻿<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gpon | Online Showroom</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,300;0,400;0,700;1,300&amp;family=Manrope:wght@200;300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "tertiary-fixed-dim": "#474747",
+                        "on-tertiary-fixed-variant": "#e2e2e2",
+                        "secondary-fixed": "#c8c6c5",
+                        "on-secondary-fixed-variant": "#3c3b3b",
+                        "secondary-fixed-dim": "#adabaa",
+                        "on-error-container": "#ffdad6",
+                        "on-primary": "#1a1c1c",
+                        "outline-variant": "#474747",
+                        "surface-container": "#1f1f1f",
+                        "on-tertiary": "#1b1b1b",
+                        "surface-container-lowest": "#0e0e0e",
+                        "tertiary-fixed": "#5e5e5e",
+                        "on-tertiary-container": "#000000",
+                        "surface-variant": "#353535",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "inverse-surface": "#e2e2e2",
+                        "surface-bright": "#393939",
+                        "on-error": "#690005",
+                        "surface": "#131313",
+                        "on-primary-container": "#000000",
+                        "on-tertiary-fixed": "#ffffff",
+                        "primary-container": "#d4d4d4",
+                        "secondary": "#c8c6c5",
+                        "secondary-container": "#474746",
+                        "inverse-primary": "#5d5f5f",
+                        "tertiary": "#e2e2e2",
+                        "on-primary-fixed-variant": "#e2e2e2",
+                        "surface-container-highest": "#353535",
+                        "primary-fixed": "#5d5f5f",
+                        "outline": "#919191",
+                        "on-surface-variant": "#c6c6c6",
+                        "surface-container-high": "#2a2a2a",
+                        "surface-container-low": "#1b1b1b",
+                        "inverse-on-surface": "#303030",
+                        "primary": "#ffffff",
+                        "surface-dim": "#131313",
+                        "on-background": "#e2e2e2",
+                        "on-primary-fixed": "#ffffff",
+                        "surface-tint": "#c6c6c7",
+                        "error": "#ffb4ab",
+                        "background": "#131313",
+                        "on-secondary": "#1c1b1b",
+                        "on-surface": "#e2e2e2",
+                        "primary-fixed-dim": "#454747",
+                        "tertiary-container": "#919191",
+                        "error-container": "#93000a",
+                        "on-secondary-container": "#e5e2e1"
+                    },
+                    fontFamily: {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #131313;
+            color: #e2e2e2;
+            -webkit-font-smoothing: antialiased;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="font-body">
+<!-- Top Navigation Bar -->
+<nav class="bg-neutral-900/70 backdrop-blur-xl fixed top-0 w-full z-50">
+<div class="flex justify-between items-center w-full px-12 py-8 mx-auto max-w-[1920px]">
+<div class="text-3xl font-['Noto_Serif'] italic font-light tracking-widest text-white">Gpon</div>
+<div class="hidden md:flex gap-12 items-center">
+<a class="font-['Noto_Serif'] tracking-[0.05em] uppercase text-xs text-white/60 hover:text-white transition-all duration-500 ease-in-out" href="index.html">Về Chúng Tôi</a>
+<a class="font-['Noto_Serif'] tracking-[0.05em] uppercase text-xs text-white/60 hover:text-white transition-all duration-500 ease-in-out" href="san-pham.html">Sản Phẩm</a>
+<a class="font-['Noto_Serif'] tracking-[0.05em] uppercase text-xs text-white border-b border-white/40 pb-1" href="online-showroom.html">Online Showroom</a>
+<a class="font-['Noto_Serif'] tracking-[0.05em] uppercase text-xs text-white/60 hover:text-white transition-all duration-500 ease-in-out" href="cong-nghe.html">Công Nghệ</a>
+<a class="font-['Noto_Serif'] tracking-[0.05em] uppercase text-xs text-white/60 hover:text-white transition-all duration-500 ease-in-out" href="lien-he.html">Liên Hệ</a>
+</div>
+<div class="flex gap-6 items-center text-white">
+<button class="scale-100 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">person</span>
+</button>
+<button class="scale-100 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-32">
+<!-- Hero Section: Immersive Showroom View -->
+<section class="px-12 mb-32">
+<div class="relative w-full aspect-[21/9] bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover opacity-80 grayscale" data-alt="high-end luxury black sports car in a minimalist architectural studio with dramatic overhead softbox lighting and clean reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8uYAnXdfRtWwj9YmbPUsOJXtMOIC5c3GHKkkHcSknPmT_0POf2BzoZfKikn6VRKGAJ7qzTHe3SIkh_wdy8PWSCFhjkclHSzeZIiATmxLiUaGBcR3RZ7F0AN_XfBk0QkxdgqCNh-IPaqbkYkFSZWiLwyG3fYFZ3Ecm0lRBVs4HXVf8XsQCDx58ido-ZZzyKLVoMnNJiYlqXaTrq4PuDs3te4yiYxi8hG3epGIVcbAUFPFevsJenKpHzTsYSm-8VFDK3rnoKjODhuM"/>
+<!-- Interactive Overlay -->
+<div class="absolute inset-0 flex flex-col justify-between p-12 bg-gradient-to-t from-surface via-transparent to-transparent">
+<div class="max-w-2xl">
+<span class="font-label text-[10px] uppercase tracking-[0.3em] text-white/50 mb-4 block">Phiên Bản Giới Hạn</span>
+<h1 class="font-headline text-6xl md:text-8xl font-light italic text-white tracking-tighter leading-tight mb-8">
+                            Gpon Aethelgard
+                        </h1>
+<p class="font-body text-on-surface-variant max-w-md text-sm leading-relaxed tracking-wide">
+                            Trải nghiệm sự giao thoa giữa kỹ thuật cơ khí chính xác và nghệ thuật tối giản đương đại. Khám phá mọi góc độ của kiệt tác.
+                        </p>
+</div>
+<div class="flex items-end justify-between">
+<div class="flex gap-4">
+<button class="px-8 py-4 bg-primary text-on-primary text-[10px] uppercase tracking-widest font-bold hover:bg-on-surface transition-colors duration-500">
+                                BẮT ĐẦU TRẢI NGHIỆM 360°
+                            </button>
+<button class="px-8 py-4 bg-white/10 backdrop-blur-md text-white text-[10px] uppercase tracking-widest font-bold hover:bg-white/20 transition-colors duration-500">
+                                CẤU HÌNH XE
+                            </button>
+</div>
+<div class="flex flex-col items-end gap-2">
+<span class="text-[10px] uppercase tracking-widest text-white/40 font-label">Góc Nhìn Hiện Tại</span>
+<span class="font-headline italic text-2xl text-white">Exterieur 01</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Product Details: Bento Grid style -->
+<section class="px-12 mb-48">
+<div class="grid grid-cols-12 gap-12">
+<!-- Large Feature Card -->
+<div class="col-span-12 md:col-span-8 bg-surface-container-low p-16 relative overflow-hidden group">
+<div class="relative z-10">
+<h2 class="font-headline text-4xl italic font-light text-white mb-6">Nội Thất Thuần Khiết</h2>
+<p class="font-body text-on-surface-variant max-w-sm mb-12 text-sm leading-relaxed">
+                            Da Nappa thủ công kết hợp cùng các chi tiết nhôm phay xước tạo nên một không gian tĩnh lặng tuyệt đối.
+                        </p>
+<ul class="space-y-4">
+<li class="flex items-center gap-4 group/item cursor-pointer">
+<span class="w-2 h-2 bg-primary"></span>
+<span class="text-[10px] uppercase tracking-widest text-white/60 group-hover/item:text-white transition-colors">Ghế Massage Công Nghệ Sinh Học</span>
+</li>
+<li class="flex items-center gap-4 group/item cursor-pointer">
+<span class="w-2 h-2 bg-primary/40"></span>
+<span class="text-[10px] uppercase tracking-widest text-white/60 group-hover/item:text-white transition-colors">Hệ Thống Âm Thanh Gpon Sonic Aura</span>
+</li>
+<li class="flex items-center gap-4 group/item cursor-pointer">
+<span class="w-2 h-2 bg-primary/40"></span>
+<span class="text-[10px] uppercase tracking-widest text-white/60 group-hover/item:text-white transition-colors">Ánh Sáng Nội Thất Ambient Pro</span>
+</li>
+</ul>
+</div>
+<img class="absolute right-0 top-0 h-full w-1/2 object-cover grayscale opacity-40 group-hover:opacity-60 transition-opacity duration-700" data-alt="close-up of luxury car interior with premium black leather seats and brushed aluminum accents in soft atmospheric light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzW5nFOhJ6V_TWPQYE-zmzpuecfN9WihXsxERj4SnDDV4VCqSA9oOtN7P87yTTKcJTaWfS7riAtikI-wa-mzUaxiCw764hMoDlVU9H70DtvRhhLdTfffcG3ENVLz5v_qTQzG8-8cJ7d7Qxu8aaFe4xw8k8uSo55HkcvL-ZvZ3U7MymIA5viYZnA08azgNrIuU671Qj5E35Y5OLQTwfpiDW6Y4PxDV6ztFia0VQoDbx2J5-1DQ1qh5AqzrCODU_K0VJZkK9vBK6t0Q"/>
+</div>
+<!-- Stats Vertical Column -->
+<div class="col-span-12 md:col-span-4 flex flex-col justify-between py-8">
+<div>
+<div class="mb-12">
+<span class="text-4xl md:text-6xl font-headline italic font-light text-white">3.2s</span>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant mt-2">0 - 100 KM/H</p>
+</div>
+<div class="mb-12">
+<span class="text-4xl md:text-6xl font-headline italic font-light text-white">750 HP</span>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant mt-2">Công Suất Cực Đại</p>
+</div>
+<div>
+<span class="text-4xl md:text-6xl font-headline italic font-light text-white">620 KM</span>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant mt-2">Phạm Vi Hoạt Động</p>
+</div>
+</div>
+<div class="pt-12 border-t border-white/10">
+<p class="font-body italic text-sm text-on-surface-variant leading-relaxed">
+                            "Mọi chi tiết đều được lược bỏ đến tận cùng của sự cần thiết, để lại duy nhất cảm giác lái thuần túy."
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Horizontal Scroll Gallery: Sophisticated Interaction -->
+<section class="mb-48">
+<div class="px-12 flex justify-between items-end mb-12">
+<div>
+<span class="font-label text-[10px] uppercase tracking-[0.3em] text-white/50 mb-2 block">Thư Viện Ảnh</span>
+<h2 class="font-headline text-5xl font-light italic text-white tracking-tighter">Chi Tiết Thiết Kế</h2>
+</div>
+<div class="flex gap-4">
+<button class="w-12 h-12 flex items-center justify-center border border-white/20 hover:border-white transition-colors duration-300">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 flex items-center justify-center border border-white/20 hover:border-white transition-colors duration-300">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="flex gap-8 overflow-x-auto hide-scrollbar px-12">
+<div class="flex-none w-[450px] aspect-[3/4] bg-surface-container-low overflow-hidden group">
+<img class="w-full h-full object-cover grayscale transition-transform duration-1000 group-hover:scale-105" data-alt="abstract close-up of a modern car headlight with sharp crystalline glass patterns and glowing led signatures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKqG7bHWOkYDVUmmF-5hTehIc6Fx1FcITP00AJzlXmSlSPm4ASDrM4rjwcOqqPTFeoNLSI8x0b2GsnmCZokqU4JRXndsG6WOMwcmEaCn_p4ses5kTXaNycmAXPv8iITb8tEhL9HtHnWtg0ID2uj-Bbz85ItqVaulBNfs5dl9DXKYnhUvWdkRhDitcuChI_O2cY2gcI0g6QBYiKO52Qgwk8z3QLuu-G0mw3wsba3CJ04gvvJYV8nPDWE9mC4XXWXrF87oBWrOUF1mk"/>
+<div class="mt-4">
+<p class="text-[10px] uppercase tracking-widest text-white/60">Hệ Thống Đèn Matrix</p>
+</div>
+</div>
+<div class="flex-none w-[450px] aspect-[3/4] bg-surface-container-low overflow-hidden group">
+<img class="w-full h-full object-cover grayscale transition-transform duration-1000 group-hover:scale-105" data-alt="macro shot of a luxury car's wheel rim featuring intricate forged alloy patterns and high-performance brake calipers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaHfiWO2kxdLw_9RI94TQ-BvZl6NPZiNrgEHd57RYmfv6ZV7qjhDbL3z_j8v9vC09LSuTPumhfAMe7ziAeNMsfbf9os9DKzMhdbkd_HlZMKxGFmTOW1kWjm07ChwIA9S8eo8QMbSJZ3w2IOzWB7Jam0jf46cZRyrzFXmF-gPS3AYI-JuPPa64zMe87joizDhOR7SreTFztPzo_X0BzNRAfbqouG1paBq3ZmQ85llvoMi-LWVDCBM0yY3JMebMP-1WgBWWnJ_CkQCc"/>
+<div class="mt-4">
+<p class="text-[10px] uppercase tracking-widest text-white/60">Vành Đúc Magnesium</p>
+</div>
+</div>
+<div class="flex-none w-[450px] aspect-[3/4] bg-surface-container-low overflow-hidden group">
+<img class="w-full h-full object-cover grayscale transition-transform duration-1000 group-hover:scale-105" data-alt="dramatic lighting on the curved hood of a matte black car showing elegant aerodynamic lines and subtle reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIs5ViIu2Ssdr-GAz9sH6xyy9oP1oIKFXn8PmJjpfBwaNw9IqzoOWuMhz6fZ6hQTtnKJPvd2AB7cHupmbNyn598-Ol220PQbAFN0ubGHj9-DFsUASK53H6NAv8HECFXsiI-kv7BygO6_Dp7p4HMK3vnYcsyRQuq-ulBzf2-fKn0jkQlgvh_nmJRRhHySwK9Yml48liLL_RqTeb5AQ0GcaVclxmxjqPpH0mx8GBTOPY1ipia_DwVmdN8v-orAs9aKz7hMlYdQW3jlQ"/>
+<div class="mt-4">
+<p class="text-[10px] uppercase tracking-widest text-white/60">Khung Gầm Carbon-Fiber</p>
+</div>
+</div>
+<div class="flex-none w-[450px] aspect-[3/4] bg-surface-container-low overflow-hidden group">
+<img class="w-full h-full object-cover grayscale transition-transform duration-1000 group-hover:scale-105" data-alt="sleek modern interior detail of a steering wheel with minimalist touch controls and premium leather stitching" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOHmrh8cC_sWS_st5BlklOez2TYC1yDyK082mPl4AdkvGyP6dTRVZck_8xFCmymLTxbn4Lxh7W7SdGXuyFcPAmE4nyYz-fj6Ex8zVi8vAON_OQjVRG8Y7jnYttO8R6KUHOKYTGkPDrdaNEIPONCeGv_ryn4xIP27Wc48DdO1OPzWkN_CCdsu-_G84sgxS5so9iw4eLnB7um4HmIflsZhYImc4OHSvclzlWGBdg5MlchFUCgmGajSzpLM1E6d_fQBUAptgsRDCtpLM"/>
+<div class="mt-4">
+<p class="text-[10px] uppercase tracking-widest text-white/60">Tay Lái Cảm Biến Haptic</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section: Subscription -->
+<section class="px-12 mb-64 flex justify-center">
+<div class="max-w-4xl text-center">
+<h2 class="font-headline text-5xl md:text-7xl italic font-light text-white mb-12 tracking-tighter">
+                    Sở Hữu Tương Lai
+                </h2>
+<p class="font-body text-on-surface-variant text-base mb-16 max-w-xl mx-auto leading-relaxed">
+                    Đặt lịch hẹn riêng tư để trải nghiệm Gpon trực tiếp tại các showroom đặc quyền trên toàn quốc.
+                </p>
+<div class="flex flex-col md:flex-row gap-4 justify-center items-center">
+<button class="w-full md:w-auto px-16 py-6 bg-primary text-on-primary text-[11px] uppercase tracking-[0.2em] font-extrabold hover:bg-neutral-200 transition-all duration-300">
+                        ĐĂNG KÝ TRẢI NGHIỆM
+                    </button>
+<button class="w-full md:w-auto px-16 py-6 border border-white/20 text-white text-[11px] uppercase tracking-[0.2em] font-bold hover:bg-white/10 transition-all duration-300">
+                        TẢI BROCHURE KỸ THUẬT
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="bg-neutral-900 w-full border-t border-white/5">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-12 py-16 gap-8 mx-auto max-w-[1920px]">
+<div class="text-xl font-['Noto_Serif'] italic tracking-tighter text-white">Gpon</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-['Manrope'] font-light tracking-[0.1em] text-[10px] uppercase text-white/40 hover:text-white transition-colors duration-300" href="#">Chính sách bảo mật</a>
+<a class="font-['Manrope'] font-light tracking-[0.1em] text-[10px] uppercase text-white/40 hover:text-white transition-colors duration-300" href="#">Điều khoản sử dụng</a>
+<a class="font-['Manrope'] font-light tracking-[0.1em] text-[10px] uppercase text-white/40 hover:text-white transition-colors duration-300" href="#">Hệ thống đại lý</a>
+<a class="font-['Manrope'] font-light tracking-[0.1em] text-[10px] uppercase text-white/40 hover:text-white transition-colors duration-300" href="#">Tuyển dụng</a>
+</div>
+<div class="font-['Manrope'] font-light tracking-[0.1em] text-[10px] uppercase text-white/40 text-center md:text-right">
+                © 2024 Gpon. Sự Quyền Uy Tĩnh Lặng.
+            </div>
+</div>
+</footer>
+</body></html>
